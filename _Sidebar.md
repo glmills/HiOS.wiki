@@ -6,4 +6,4 @@ Garrett Mills
 
 [garrett@glmills.gq](mailto:garrett@glmills.gq)
 
-[glmills.gq](http://glmlills.gq/)
+[glmills.gq](http://glmills.gq/)
